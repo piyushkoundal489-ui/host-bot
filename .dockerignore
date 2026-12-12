@@ -1,0 +1,15 @@
+.git
+.gitignore
+.env
+__pycache__/
+*.pyc
+hosting_data.json
+.hosting_secret.key
+bots/
+bot_data/
+bot_logs/
+hosted_files/
+hosted_bot_users/
+backup/
+pip_packages/
+gateway_qr/
